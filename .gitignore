@@ -1,0 +1,8 @@
+backup1/
+backup2/
+backup3/
+# Excluded files
+Artatix-Kelola-Venue.zip
+README.md
+ADMIN_ACTIONS.md
+backup5_stable/
